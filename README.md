@@ -121,4 +121,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
-Made by **<your-name>** - [GitHub](https://github.com/Bhushan-kumar-1/Video-Confrencing>)
+Made by **<Bhushan-Kumar>** 
